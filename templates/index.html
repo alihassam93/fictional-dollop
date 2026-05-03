@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Side Hustles</title>
+    <style>
+        body { font-family: Arial; background: #0f172a; color: white; padding: 20px; }
+        h1 { color: #22c55e; }
+        .card { background: #1e293b; padding: 15px; margin: 10px 0; border-radius: 10px; }
+        a { color: #38bdf8; }
+        button { padding: 10px; background: #22c55e; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>AI Side Hustles for Beginners</h1>
+    <a href="/add"><button>Add New Idea</button></a>
+    {% for post in posts %}
+        <div class="card">
+            <h3>{{ post[1] }}</h3>
+            <p>{{ post[2] }}</p>
+        </div>
+    {% endfor %}
+</body>
+</html>
